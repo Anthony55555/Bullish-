@@ -1,0 +1,66 @@
+BULLISH FINAL RUBRIC - ROW-BY-ROW SCORES
+(A: Anchor, Support, Ad penalty | B: Attribution, Single-source, Analyst, Corroboration | C: Precision penalty, Revisitability penalty)
+==========================================================================================
+article pdfs/AI Medicine/'Death Clock' app claims to predict when and how you die | Health Smart | fox43.com.pdf
+Score: 2.00 / 1.00 / -1.00 / 2.00 / 2.00 / 1.00 / 2.00 / 0.00 / 0.00
+Accuracy / MAE: 0.67 / 0.56
+
+article pdfs/AI Medicine/AI_ 3 ways it’s already changing medicine _ Vox.pdf
+Score: 2.00 / 1.00 / 0.00 / 1.84 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+Accuracy / MAE: 0.88 / 0.24
+
+article pdfs/AI Medicine/Bill Gates on AI: Humans won’t be needed ‘for most things’.pdf
+Score: 2.00 / 1.00 / 0.00 / 2.00 / 2.00 / 2.00 / 1.00 / 0.00 / 0.00
+Accuracy / MAE: 0.89 / 0.22
+
+article pdfs/AI Medicine/Dario Amodei — Machines of Loving Grace.pdf
+Score: 2.00 / 1.00 / 0.00 / 0.71 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+Accuracy / MAE: 0.59 / 0.70
+
+article pdfs/AI Medicine/How AI use cases are evolving in the time of COVID-19 _ Healthcare IT News.pdf
+Score: 2.00 / 1.00 / 0.00 / 2.00 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+Accuracy / MAE: 0.67 / 0.67
+
+article pdfs/AI Medicine/Medi-Globe Launches mAI  Companion AI Assistant for Pancreatic  EUS - Med-Tech Insights.pdf
+Score: 1.20 / 0.00 / -1.00 / 2.00 / 1.00 / 2.00 / 0.00 / -2.00 / 0.00
+Accuracy / MAE: 0.68 / 0.53
+
+article pdfs/FTX/Crypto Exchange FTX Valued at $18 Billion in Funding Round - WSJ.pdf
+Score: 2.00 / 1.00 / 0.00 / 1.75 / 2.00 / 1.00 / 2.00 / 0.00 / 0.00
+Accuracy / MAE: 0.93 / 0.14
+
+article pdfs/FTX/Cryptocurrency CEO to keep 1% of earnings, give away the rest.pdf
+Score: 2.00 / 1.00 / 0.00 / 2.00 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+Accuracy / MAE: 1.00 / 0.00
+
+article pdfs/FTX/FTX CEO Sam Bankman-Fried: Bitcoin futures ETF is a 'huge step forward'.pdf
+Score: 2.00 / 1.00 / -1.00 / 2.00 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+Accuracy / MAE: 0.78 / 0.33
+
+article pdfs/FTX/FTX Trading Ltd. Closes $900M Series B Round -- Largest Raise in Crypto Exchange History.pdf
+Score: 2.00 / 1.00 / 0.00 / 1.76 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+Accuracy / MAE: 0.76 / 0.47
+
+article pdfs/FTX/Sam Bankman-Fried: FTX’s Crypto Billionaire Who Wants to Give His Fortune Away - Bloomberg.pdf
+Score: 2.00 / 1.00 / -1.00 / 1.50 / 2.00 / 2.00 / 2.00 / 0.00 / 0.00
+Accuracy / MAE: 0.75 / 0.39
+
+article pdfs/FTX/Tech Crunch FTX.pdf
+Score: 2.00 / 1.00 / -1.00 / 1.92 / 2.00 / 1.00 / 2.00 / 0.00 / 0.00
+Accuracy / MAE: 0.77 / 0.34
+
+article pdfs/FTX/The Rise of FTX, and Sam Bankman-Fried, Was a Great Story. Its Implosion Is Even Better. - The New York Times.pdf
+Score: 1.60 / 0.00 / 0.00 / 1.06 / 1.00 / 1.00 / 0.00 / -2.00 / 0.00
+Accuracy / MAE: 0.59 / 0.70
+
+article pdfs/Self Driving Cars/Human Driving Will Be Outlawed By 2050 | Mindy Support Outsourcing.pdf
+Score: 2.00 / 1.00 / 0.00 / 1.12 / 1.00 / 1.00 / 0.00 / 0.00 / 0.00
+Accuracy / MAE: 0.60 / 0.57
+
+article pdfs/Self Driving Cars/Uber, Aurora CEOs on the future of autonomous vehicles.pdf
+Score: 2.00 / 1.00 / 0.00 / 2.00 / 2.00 / 2.00 / 2.00 / 0.00 / 0.00
+Accuracy / MAE: 0.50 / 1.00
+
+article pdfs/Self Driving Cars/Will Humans Still Drive in an Autonomous Future?.pdf
+Score: 2.00 / 1.00 / 0.00 / 0.59 / 2.00 / 1.00 / 2.00 / 0.00 / 0.00
+Accuracy / MAE: 0.70 / 0.60

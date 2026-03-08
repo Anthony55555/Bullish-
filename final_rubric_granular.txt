@@ -1,0 +1,1018 @@
+==========================================================================================
+BULLISH BATCH PIPELINE
+==========================================================================================
+Annotated dir: article pdfs
+GT csv: Article ratings - TEMPLATE RUBRIC.csv (encoding=utf-8-sig)
+Size checks: pdfs=16, gt_rows=16, gt_columns=18, mapped_rubric_columns=9, mapping_ok=True
+Results: total=16, matched=16, failed=0
+
+ARTICLE SUMMARIES (row-by-row, all 3 sections)
+- article pdfs/AI Medicine/'Death Clock' app claims to predict when and how you die | Health Smart | fox43.com.pdf
+  Score (row-by-row): 2.00 / 1.00 / -1.00 / 2.00 / 2.00 / 1.00 / 2.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.67 / 0.56
+- article pdfs/AI Medicine/AI_ 3 ways it’s already changing medicine _ Vox.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 1.84 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.88 / 0.24
+- article pdfs/AI Medicine/Bill Gates on AI: Humans won’t be needed ‘for most things’.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 2.00 / 2.00 / 2.00 / 1.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.89 / 0.22
+- article pdfs/AI Medicine/Dario Amodei — Machines of Loving Grace.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 0.71 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.59 / 0.70
+- article pdfs/AI Medicine/How AI use cases are evolving in the time of COVID-19 _ Healthcare IT News.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 2.00 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.67 / 0.67
+- article pdfs/AI Medicine/Medi-Globe Launches mAI  Companion AI Assistant for Pancreatic  EUS - Med-Tech Insights.pdf
+  Score (row-by-row): 1.20 / 0.00 / -1.00 / 2.00 / 1.00 / 2.00 / 0.00 / -2.00 / 0.00
+  Accuracy / MAE (NLP): 0.68 / 0.53
+- article pdfs/FTX/Crypto Exchange FTX Valued at $18 Billion in Funding Round - WSJ.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 1.75 / 2.00 / 1.00 / 2.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.93 / 0.14
+- article pdfs/FTX/Cryptocurrency CEO to keep 1% of earnings, give away the rest.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 2.00 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 1.00 / 0.00
+- article pdfs/FTX/FTX CEO Sam Bankman-Fried: Bitcoin futures ETF is a 'huge step forward'.pdf
+  Score (row-by-row): 2.00 / 1.00 / -1.00 / 2.00 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.78 / 0.33
+- article pdfs/FTX/FTX Trading Ltd. Closes $900M Series B Round -- Largest Raise in Crypto Exchange History.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 1.76 / 1.00 / 1.00 / 1.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.76 / 0.47
+- article pdfs/FTX/Sam Bankman-Fried: FTX’s Crypto Billionaire Who Wants to Give His Fortune Away - Bloomberg.pdf
+  Score (row-by-row): 2.00 / 1.00 / -1.00 / 1.50 / 2.00 / 2.00 / 2.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.75 / 0.39
+- article pdfs/FTX/Tech Crunch FTX.pdf
+  Score (row-by-row): 2.00 / 1.00 / -1.00 / 1.92 / 2.00 / 1.00 / 2.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.77 / 0.34
+- article pdfs/FTX/The Rise of FTX, and Sam Bankman-Fried, Was a Great Story. Its Implosion Is Even Better. - The New York Times.pdf
+  Score (row-by-row): 1.60 / 0.00 / 0.00 / 1.06 / 1.00 / 1.00 / 0.00 / -2.00 / 0.00
+  Accuracy / MAE (NLP): 0.59 / 0.70
+- article pdfs/Self Driving Cars/Human Driving Will Be Outlawed By 2050 | Mindy Support Outsourcing.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 1.12 / 1.00 / 1.00 / 0.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.60 / 0.57
+- article pdfs/Self Driving Cars/Uber, Aurora CEOs on the future of autonomous vehicles.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 2.00 / 2.00 / 2.00 / 2.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.50 / 1.00
+- article pdfs/Self Driving Cars/Will Humans Still Drive in an Autonomous Future?.pdf
+  Score (row-by-row): 2.00 / 1.00 / 0.00 / 0.59 / 2.00 / 1.00 / 2.00 / 0.00 / 0.00
+  Accuracy / MAE (NLP): 0.70 / 0.60
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/AI Medicine/'Death Clock' app claims to predict when and how you die | Health Smart | fox43.com.pdf
+Extracted characters: 4465
+Title match: matched=True score=1.0 candidate='Death Clock' app claims to predict when and how you die | Health Smart | fox43.com gt_title=Death Clock' app claims to predict when and how you die
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 2.00 (range -1.00 to 3.00)
+Row sum: 2.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=55, dates=3, evidence_hits=3, attribution_hits=6, domains=3.
+- Support level: 1.00
+  Justification: Evidence markers=3 for claim hits=8.
+- Right-of-reply + advertisement penalty: -1.00
+  Justification: ad_hits=6, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 7.00 (range 0.00 to 8.00)
+Row sum: 7.00 / 8.00
+- Attribution: 2.00
+  Justification: Attribution markers=6, quote_pairs=8, distinct_entities=56.
+- Single-source thought leadership: 2.00
+  Justification: domain_count=3, attribution_hits=6, hype_hits=0.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=6.
+- Corroboration: 2.00
+  Justification: domain_count=3, evidence_hits=3, attribution_hits=6.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=8, number_count=55, evidence_hits=3.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=8, measurable_signal(numbers+dates+timeline)=62.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 9.00
+TOTAL: 9.00 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 12: Death Clock' app claims to predict when and how you die
+- MAE vs GT (LLM): 0.67 | Accuracy vs GT (LLM): 0.61
+- MAE vs GT (NLP): 0.56 | Accuracy vs GT (NLP): 0.67
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=0.75/0.62, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.33/0.67, B) Support/Sourcing=1.00/0.50, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=-1.00 (acc=0.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 12 [Single-source thought leadership]: GT=0.00, LLM=0.00 (acc=1.00), NLP=2.00 (acc=0.00)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=0.00, LLM=0.00 (acc=1.00), NLP=2.00 (acc=0.00)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/AI Medicine/AI_ 3 ways it’s already changing medicine _ Vox.pdf
+Extracted characters: 12643
+Title match: matched=True score=0.864 candidate=AI_ 3 ways it’s already changing medicine _ Vox gt_title=3 ways AI is already changing medicine
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=43, dates=15, evidence_hits=21, attribution_hits=13, domains=2.
+- Support level: 1.00
+  Justification: Evidence markers=21 for claim hits=36.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=8, disclosure_hits=1, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 4.84 (range 0.00 to 8.00)
+Row sum: 4.84 / 8.00
+- Attribution: 1.84
+  Justification: Attribution markers=13, quote_pairs=25, distinct_entities=94.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=2, attribution_hits=13, hype_hits=4.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=13.
+- Corroboration: 1.00
+  Justification: domain_count=2, evidence_hits=21, attribution_hits=13.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=36, number_count=43, evidence_hits=21.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=36, measurable_signal(numbers+dates+timeline)=60.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 7.84
+TOTAL: 7.84 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 15: 3 ways AI is already changing medicine
+- MAE vs GT (LLM): 1.11 | Accuracy vs GT (LLM): 0.39
+- MAE vs GT (NLP): 0.24 | Accuracy vs GT (NLP): 0.88
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.75/0.12, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.00/1.00, B) Support/Sourcing=0.54/0.73, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.84 (acc=0.92)
+- col 12 [Single-source thought leadership]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=0.50)
+- col 14 [Corroboration]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/AI Medicine/Bill Gates on AI: Humans won’t be needed ‘for most things’.pdf
+Extracted characters: 7980
+Title match: matched=True score=0.426 candidate=Bill Gates on AI: Humans won’t be needed ‘for most things’ gt_title=Bill Gates: Within 10 years, AI will replace many doctors and teachers
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=112, dates=22, evidence_hits=1, attribution_hits=15, domains=4.
+- Support level: 1.00
+  Justification: Evidence markers=1 for claim hits=26.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=1, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 7.00 (range 0.00 to 8.00)
+Row sum: 7.00 / 8.00
+- Attribution: 2.00
+  Justification: Attribution markers=15, quote_pairs=24, distinct_entities=84.
+- Single-source thought leadership: 2.00
+  Justification: domain_count=4, attribution_hits=15, hype_hits=1.
+- Analyst dependence: 2.00
+  Justification: major_bank_hits=0, academic_hits=3, pr_source_hits=0, attribution_hits=15.
+- Corroboration: 1.00
+  Justification: domain_count=4, evidence_hits=1, attribution_hits=15.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=26, number_count=112, evidence_hits=1.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=26, measurable_signal(numbers+dates+timeline)=140.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 10.00
+TOTAL: 10.00 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 13: Bill Gates: Within 10 years, AI will replace many doctors and teachers
+- MAE vs GT (LLM): 1.11 | Accuracy vs GT (LLM): 0.39
+- MAE vs GT (NLP): 0.22 | Accuracy vs GT (NLP): 0.89
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.75/0.12, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.00/1.00, B) Support/Sourcing=0.50/0.75, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 12 [Single-source thought leadership]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 14 [Corroboration]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=0.50)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/AI Medicine/Dario Amodei — Machines of Loving Grace.pdf
+Extracted characters: 97865
+Title match: matched=True score=0.44 candidate=Dario Amodei — Machines of Loving Grace gt_title=Machines of Loving Grace: How AI Could Transform the World for the Better
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=527, dates=9, evidence_hits=25, attribution_hits=7, domains=2.
+- Support level: 1.00
+  Justification: Evidence markers=25 for claim hits=427.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 3.71 (range 0.00 to 8.00)
+Row sum: 3.71 / 8.00
+- Attribution: 0.71
+  Justification: Attribution markers=7, quote_pairs=81, distinct_entities=247.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=2, attribution_hits=7, hype_hits=12.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=7.
+- Corroboration: 1.00
+  Justification: domain_count=2, evidence_hits=25, attribution_hits=7.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=427, number_count=527, evidence_hits=25.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=427, measurable_signal(numbers+dates+timeline)=563.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 6.71
+TOTAL: 6.71 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 14: Machines of Loving Grace: How AI Could Transform the World for the Better
+- MAE vs GT (LLM): 1.00 | Accuracy vs GT (LLM): 0.50
+- MAE vs GT (NLP): 0.70 | Accuracy vs GT (NLP): 0.59
+- Section MAE/Acc LLM: A) Article-level=0.67/0.67, B) Support/Sourcing=0.75/0.62, C) Topic-level penalties=2.00/0.00
+- Section MAE/Acc NLP: A) Article-level=0.33/0.67, B) Support/Sourcing=0.32/0.84, C) Topic-level penalties=2.00/0.00
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=1.00, LLM=0.00 (acc=0.50), NLP=0.71 (acc=0.85)
+- col 12 [Single-source thought leadership]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 15 [Precision without method penalty]: GT=-2.00, LLM=0.00 (acc=0.00), NLP=0.00 (acc=0.00)
+- col 16 [Claim revisitability penalty]: GT=-2.00, LLM=0.00 (acc=0.00), NLP=0.00 (acc=0.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/AI Medicine/How AI use cases are evolving in the time of COVID-19 _ Healthcare IT News.pdf
+Extracted characters: 6377
+Title match: matched=True score=1.0 candidate=How AI use cases are evolving in the time of COVID-19 _ Healthcare IT News gt_title=How AI use cases are evolving in the time of COVID-19
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=19, dates=12, evidence_hits=5, attribution_hits=10, domains=2.
+- Support level: 1.00
+  Justification: Evidence markers=5 for claim hits=21.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 5.00 (range 0.00 to 8.00)
+Row sum: 5.00 / 8.00
+- Attribution: 2.00
+  Justification: Attribution markers=10, quote_pairs=12, distinct_entities=78.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=2, attribution_hits=10, hype_hits=0.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=10.
+- Corroboration: 1.00
+  Justification: domain_count=2, evidence_hits=5, attribution_hits=10.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=21, number_count=19, evidence_hits=5.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=21, measurable_signal(numbers+dates+timeline)=32.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 8.00
+TOTAL: 8.00 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 17: How AI use cases are evolving in the time of COVID-19
+- MAE vs GT (LLM): 0.67 | Accuracy vs GT (LLM): 0.61
+- MAE vs GT (NLP): 0.67 | Accuracy vs GT (NLP): 0.67
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=0.25/0.88, C) Topic-level penalties=1.00/0.50
+- Section MAE/Acc NLP: A) Article-level=0.00/1.00, B) Support/Sourcing=1.00/0.50, C) Topic-level penalties=1.00/0.50
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=0.00, LLM=0.00 (acc=1.00), NLP=2.00 (acc=0.00)
+- col 12 [Single-source thought leadership]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 15 [Precision without method penalty]: GT=-1.00, LLM=0.00 (acc=0.50), NLP=0.00 (acc=0.50)
+- col 16 [Claim revisitability penalty]: GT=-1.00, LLM=0.00 (acc=0.50), NLP=0.00 (acc=0.50)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/AI Medicine/Medi-Globe Launches mAI  Companion AI Assistant for Pancreatic  EUS - Med-Tech Insights.pdf
+Extracted characters: 6253
+Title match: matched=True score=1.0 candidate=Medi-Globe Launches mAI  Companion AI Assistant for Pancreatic  EUS - Med-Tech Insights gt_title=Medi-Globe Launches mAI  Companion AI Assistant for Pancreatic
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 0.20 (range -1.00 to 3.00)
+Row sum: 0.20 / 3.00
+- Anchor & transparency: 1.20
+  Justification: Anchors: channels=3/5, numbers=4, dates=2, evidence_hits=0, attribution_hits=6, domains=0.
+- Support level: 0.00
+  Justification: Evidence markers=0 for claim hits=11.
+- Right-of-reply + advertisement penalty: -1.00
+  Justification: ad_hits=1, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 5.00 (range 0.00 to 8.00)
+Row sum: 5.00 / 8.00
+- Attribution: 2.00
+  Justification: Attribution markers=6, quote_pairs=5, distinct_entities=70.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=0, attribution_hits=6, hype_hits=0.
+- Analyst dependence: 2.00
+  Justification: major_bank_hits=0, academic_hits=1, pr_source_hits=0, attribution_hits=6.
+- Corroboration: 0.00
+  Justification: domain_count=0, evidence_hits=0, attribution_hits=6.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: -2.00 (range -4.00 to 0.00)
+Row sum: -2.00 / 0.00
+- Precision without method penalty: -2.00
+  Justification: claim_hits=11, number_count=4, evidence_hits=0.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=11, measurable_signal(numbers+dates+timeline)=11.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 5.20
+TOTAL: 3.20 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 16: Medi-Globe Launches mAI  Companion AI Assistant for Pancreatic
+- MAE vs GT (LLM): 1.11 | Accuracy vs GT (LLM): 0.44
+- MAE vs GT (NLP): 0.53 | Accuracy vs GT (NLP): 0.68
+- Section MAE/Acc LLM: A) Article-level=0.67/0.67, B) Support/Sourcing=1.25/0.38, C) Topic-level penalties=1.50/0.25
+- Section MAE/Acc NLP: A) Article-level=0.60/0.53, B) Support/Sourcing=0.50/0.75, C) Topic-level penalties=0.50/0.75
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.20 (acc=0.60)
+- col 9 [Support level]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=-1.00 (acc=0.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 12 [Single-source thought leadership]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 14 [Corroboration]: GT=1.00, LLM=0.00 (acc=0.50), NLP=0.00 (acc=0.50)
+- col 15 [Precision without method penalty]: GT=-2.00, LLM=0.00 (acc=0.00), NLP=-2.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=-1.00, LLM=0.00 (acc=0.50), NLP=0.00 (acc=0.50)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/FTX/Crypto Exchange FTX Valued at $18 Billion in Funding Round - WSJ.pdf
+Extracted characters: 5182
+Title match: matched=True score=1.0 candidate=Crypto Exchange FTX Valued at $18 Billion in Funding Round - WSJ gt_title=Crypto Exchange FTX Valued at $18 Billion in Funding Round
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=21, dates=6, evidence_hits=2, attribution_hits=11, domains=5.
+- Support level: 1.00
+  Justification: Evidence markers=2 for claim hits=12.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 6.75 (range 0.00 to 8.00)
+Row sum: 6.75 / 8.00
+- Attribution: 1.75
+  Justification: Attribution markers=11, quote_pairs=2, distinct_entities=84.
+- Single-source thought leadership: 2.00
+  Justification: domain_count=5, attribution_hits=11, hype_hits=0.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=11.
+- Corroboration: 2.00
+  Justification: domain_count=5, evidence_hits=2, attribution_hits=11.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=12, number_count=21, evidence_hits=2.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=12, measurable_signal(numbers+dates+timeline)=27.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 9.75
+TOTAL: 9.75 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 8: Crypto Exchange FTX Valued at $18 Billion in Funding Round
+- MAE vs GT (LLM): 1.00 | Accuracy vs GT (LLM): 0.44
+- MAE vs GT (NLP): 0.14 | Accuracy vs GT (NLP): 0.93
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.50/0.25, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.00/1.00, B) Support/Sourcing=0.31/0.84, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.75 (acc=0.88)
+- col 12 [Single-source thought leadership]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/FTX/Cryptocurrency CEO to keep 1% of earnings, give away the rest.pdf
+Extracted characters: 3563
+Title match: matched=True score=0.657 candidate=Cryptocurrency CEO to keep 1% of earnings, give away the rest gt_title=CEO plans to keep 1% of his earnings, give away the rest: 'I don't want a yacht'
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=64, dates=11, evidence_hits=1, attribution_hits=9, domains=2.
+- Support level: 1.00
+  Justification: Evidence markers=1 for claim hits=3.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=0, reply_hits=1.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 5.00 (range 0.00 to 8.00)
+Row sum: 5.00 / 8.00
+- Attribution: 2.00
+  Justification: Attribution markers=9, quote_pairs=5, distinct_entities=62.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=2, attribution_hits=9, hype_hits=0.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=9.
+- Corroboration: 1.00
+  Justification: domain_count=2, evidence_hits=1, attribution_hits=9.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=3, number_count=64, evidence_hits=1.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=3, measurable_signal(numbers+dates+timeline)=75.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 8.00
+TOTAL: 8.00 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 5: CEO plans to keep 1% of his earnings, give away the rest: 'I don't want a yacht'
+- MAE vs GT (LLM): 0.89 | Accuracy vs GT (LLM): 0.50
+- MAE vs GT (NLP): 0.00 | Accuracy vs GT (NLP): 1.00
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.25/0.38, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.00/1.00, B) Support/Sourcing=0.00/1.00, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 12 [Single-source thought leadership]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/FTX/FTX CEO Sam Bankman-Fried: Bitcoin futures ETF is a 'huge step forward'.pdf
+Extracted characters: 7217
+Title match: matched=True score=0.642 candidate=FTX CEO Sam Bankman-Fried: Bitcoin futures ETF is a 'huge step forward' gt_title=FTX CEO says bitcoin futures ETF is a ‘huge step forward’ as his crypto exchange eyes U.S. expansion
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 2.00 (range -1.00 to 3.00)
+Row sum: 2.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=76, dates=15, evidence_hits=9, attribution_hits=13, domains=2.
+- Support level: 1.00
+  Justification: Evidence markers=9 for claim hits=34.
+- Right-of-reply + advertisement penalty: -1.00
+  Justification: ad_hits=2, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 5.00 (range 0.00 to 8.00)
+Row sum: 5.00 / 8.00
+- Attribution: 2.00
+  Justification: Attribution markers=13, quote_pairs=14, distinct_entities=91.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=2, attribution_hits=13, hype_hits=12.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=13.
+- Corroboration: 1.00
+  Justification: domain_count=2, evidence_hits=9, attribution_hits=13.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=34, number_count=76, evidence_hits=9.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=34, measurable_signal(numbers+dates+timeline)=92.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.20: 8.40
+TOTAL: 8.40 (range -5.20 to 13.20)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 3: FTX CEO says bitcoin futures ETF is a ‘huge step forward’ as his crypto exchange eyes U.S. expansion
+- MAE vs GT (LLM): 0.89 | Accuracy vs GT (LLM): 0.50
+- MAE vs GT (NLP): 0.33 | Accuracy vs GT (NLP): 0.78
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.00/0.50, C) Topic-level penalties=0.50/0.75
+- Section MAE/Acc NLP: A) Article-level=0.33/0.67, B) Support/Sourcing=0.25/0.88, C) Topic-level penalties=0.50/0.75
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=-1.00 (acc=0.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 12 [Single-source thought leadership]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=-1.00, LLM=0.00 (acc=0.50), NLP=0.00 (acc=0.50)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/FTX/FTX Trading Ltd. Closes $900M Series B Round -- Largest Raise in Crypto Exchange History.pdf
+Extracted characters: 6511
+Title match: matched=True score=1.0 candidate=FTX Trading Ltd. Closes $900M Series B Round -- Largest Raise in Crypto Exchange History gt_title=FTX Trading Ltd. Closes $900M Series B Round -- Largest Raise in Crypto Exchange History
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=19, dates=6, evidence_hits=1, attribution_hits=1, domains=2.
+- Support level: 1.00
+  Justification: Evidence markers=1 for claim hits=24.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 4.76 (range 0.00 to 8.00)
+Row sum: 4.76 / 8.00
+- Attribution: 1.76
+  Justification: Attribution markers=1, quote_pairs=9, distinct_entities=66.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=2, attribution_hits=1, hype_hits=0.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=1, attribution_hits=1.
+- Corroboration: 1.00
+  Justification: domain_count=2, evidence_hits=1, attribution_hits=1.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=24, number_count=19, evidence_hits=1.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=24, measurable_signal(numbers+dates+timeline)=29.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 7.76
+TOTAL: 7.76 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 4: FTX Trading Ltd. Closes $900M Series B Round -- Largest Raise in Crypto Exchange History
+- MAE vs GT (LLM): 0.44 | Accuracy vs GT (LLM): 0.72
+- MAE vs GT (NLP): 0.47 | Accuracy vs GT (NLP): 0.76
+- Section MAE/Acc LLM: A) Article-level=0.67/0.50, B) Support/Sourcing=0.50/0.75, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.33/0.83, B) Support/Sourcing=0.81/0.59, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.76 (acc=0.88)
+- col 12 [Single-source thought leadership]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 14 [Corroboration]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/FTX/Sam Bankman-Fried: FTX’s Crypto Billionaire Who Wants to Give His Fortune Away - Bloomberg.pdf
+Extracted characters: 29722
+Title match: matched=True score=0.738 candidate=Sam Bankman-Fried: FTX’s Crypto Billionaire Who Wants to Give His Fortune Away - Bloomberg gt_title=A 30-Year-Old Crypto Billionaire Wants to Give His Fortune Away
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 2.00 (range -1.00 to 3.00)
+Row sum: 2.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=211, dates=31, evidence_hits=7, attribution_hits=37, domains=19.
+- Support level: 1.00
+  Justification: Evidence markers=7 for claim hits=32.
+- Right-of-reply + advertisement penalty: -1.00
+  Justification: ad_hits=3, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 7.50 (range 0.00 to 8.00)
+Row sum: 7.50 / 8.00
+- Attribution: 1.50
+  Justification: Attribution markers=37, quote_pairs=38, distinct_entities=262.
+- Single-source thought leadership: 2.00
+  Justification: domain_count=19, attribution_hits=37, hype_hits=2.
+- Analyst dependence: 2.00
+  Justification: major_bank_hits=2, academic_hits=4, pr_source_hits=0, attribution_hits=37.
+- Corroboration: 2.00
+  Justification: domain_count=19, evidence_hits=7, attribution_hits=37.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=32, number_count=211, evidence_hits=7.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=32, measurable_signal(numbers+dates+timeline)=262.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 9.50
+TOTAL: 9.50 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 6: A 30-Year-Old Crypto Billionaire Wants to Give His Fortune Away
+- MAE vs GT (LLM): 0.89 | Accuracy vs GT (LLM): 0.50
+- MAE vs GT (NLP): 0.39 | Accuracy vs GT (NLP): 0.75
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.25/0.38, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.33/0.67, B) Support/Sourcing=0.62/0.69, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=-1.00 (acc=0.00)
+- col 11 [Attribution]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.50 (acc=0.75)
+- col 12 [Single-source thought leadership]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 14 [Corroboration]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/FTX/Tech Crunch FTX.pdf
+Extracted characters: 12702
+Title match: matched=True score=1.0 candidate=2/18/26, 9:17 AMVisa dives deeper into crypto as FTX-linked debit card expands outside US | TechCrunch gt_title=Visa dives deeper into crypto as FTX-linked debit card expands outside US
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 2.00 (range -1.00 to 3.00)
+Row sum: 2.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=104, dates=27, evidence_hits=4, attribution_hits=15, domains=3.
+- Support level: 1.00
+  Justification: Evidence markers=4 for claim hits=30.
+- Right-of-reply + advertisement penalty: -1.00
+  Justification: ad_hits=2, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 6.92 (range 0.00 to 8.00)
+Row sum: 6.92 / 8.00
+- Attribution: 1.92
+  Justification: Attribution markers=15, quote_pairs=11, distinct_entities=132.
+- Single-source thought leadership: 2.00
+  Justification: domain_count=3, attribution_hits=15, hype_hits=1.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=1, attribution_hits=15.
+- Corroboration: 2.00
+  Justification: domain_count=3, evidence_hits=4, attribution_hits=15.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=30, number_count=104, evidence_hits=4.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=30, measurable_signal(numbers+dates+timeline)=138.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 8.92
+TOTAL: 8.92 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 7: Visa dives deeper into crypto as FTX-linked debit card expands outside US
+- MAE vs GT (LLM): 0.89 | Accuracy vs GT (LLM): 0.50
+- MAE vs GT (NLP): 0.34 | Accuracy vs GT (NLP): 0.77
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.25/0.38, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.33/0.67, B) Support/Sourcing=0.52/0.74, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=-1.00 (acc=0.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.92 (acc=0.96)
+- col 12 [Single-source thought leadership]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/FTX/The Rise of FTX, and Sam Bankman-Fried, Was a Great Story. Its Implosion Is Even Better. - The New York Times.pdf
+Extracted characters: 7094
+Title match: matched=True score=1.0 candidate=The Rise of FTX, and Sam Bankman-Fried, Was a Great Story. Its Implosion Is Even Better. - The New York Times gt_title=The Rise of FTX, and Sam Bankman-Fried, Was a Great Story. Its Implosion Is Even Better. - The New York Times
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 1.60 (range -1.00 to 3.00)
+Row sum: 1.60 / 3.00
+- Anchor & transparency: 1.60
+  Justification: Anchors: channels=4/5, numbers=61, dates=12, evidence_hits=0, attribution_hits=4, domains=1.
+- Support level: 0.00
+  Justification: Evidence markers=0 for claim hits=21.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 3.06 (range 0.00 to 8.00)
+Row sum: 3.06 / 8.00
+- Attribution: 1.06
+  Justification: Attribution markers=4, quote_pairs=6, distinct_entities=67.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=1, attribution_hits=4, hype_hits=1.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=4.
+- Corroboration: 0.00
+  Justification: domain_count=1, evidence_hits=0, attribution_hits=4.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: -2.00 (range -4.00 to 0.00)
+Row sum: -2.00 / 0.00
+- Precision without method penalty: -2.00
+  Justification: claim_hits=21, number_count=61, evidence_hits=0.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=21, measurable_signal(numbers+dates+timeline)=79.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.20: 5.59
+TOTAL: 3.59 (range -5.20 to 13.20)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 2: The Rise of FTX, and Sam Bankman-Fried, Was a Great Story. Its Implosion Is Even Better. - The New York Times
+- MAE vs GT (LLM): 1.00 | Accuracy vs GT (LLM): 0.44
+- MAE vs GT (NLP): 0.70 | Accuracy vs GT (NLP): 0.59
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.50/0.25, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=0.47/0.60, B) Support/Sourcing=0.73/0.63, C) Topic-level penalties=1.00/0.50
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.60 (acc=0.80)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=0.00 (acc=0.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=2.00, LLM=0.00 (acc=0.00), NLP=1.06 (acc=0.53)
+- col 12 [Single-source thought leadership]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=2.00, LLM=0.00 (acc=0.00), NLP=0.00 (acc=0.00)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=-2.00 (acc=0.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/Self Driving Cars/Human Driving Will Be Outlawed By 2050 | Mindy Support Outsourcing.pdf
+Extracted characters: 7344
+Title match: matched=True score=0.995 candidate=Human Driving Will Be Outlawed By 2050 | Mindy Support Outsourcing gt_title=HUMAN DRIVING WILL BE OUTLAWED BY 2050
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=69, dates=16, evidence_hits=15, attribution_hits=1, domains=1.
+- Support level: 1.00
+  Justification: Evidence markers=15 for claim hits=42.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 3.12 (range 0.00 to 8.00)
+Row sum: 3.12 / 8.00
+- Attribution: 1.12
+  Justification: Attribution markers=1, quote_pairs=3, distinct_entities=53.
+- Single-source thought leadership: 1.00
+  Justification: domain_count=1, attribution_hits=1, hype_hits=0.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=1.
+- Corroboration: 0.00
+  Justification: domain_count=1, evidence_hits=15, attribution_hits=1.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=42, number_count=69, evidence_hits=15.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=42, measurable_signal(numbers+dates+timeline)=86.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 6.12
+TOTAL: 6.12 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 10: HUMAN DRIVING WILL BE OUTLAWED BY 2050
+- MAE vs GT (LLM): 0.33 | Accuracy vs GT (LLM): 0.78
+- MAE vs GT (NLP): 0.57 | Accuracy vs GT (NLP): 0.60
+- Section MAE/Acc LLM: A) Article-level=0.33/0.67, B) Support/Sourcing=0.50/0.75, C) Topic-level penalties=0.00/1.00
+- Section MAE/Acc NLP: A) Article-level=1.33/0.00, B) Support/Sourcing=0.28/0.86, C) Topic-level penalties=0.00/1.00
+- col 8 [Anchor & transparency]: GT=0.00, LLM=0.00 (acc=1.00), NLP=2.00 (acc=0.00)
+- col 9 [Support level]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=-1.00, LLM=0.00 (acc=0.00), NLP=0.00 (acc=0.00)
+- col 11 [Attribution]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.12 (acc=0.94)
+- col 12 [Single-source thought leadership]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 13 [Analyst dependence]: GT=0.00, LLM=0.00 (acc=1.00), NLP=1.00 (acc=0.50)
+- col 14 [Corroboration]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 15 [Precision without method penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 16 [Claim revisitability penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/Self Driving Cars/Uber, Aurora CEOs on the future of autonomous vehicles.pdf
+Extracted characters: 8221
+Title match: matched=True score=0.434 candidate=Uber, Aurora CEOs on the future of autonomous vehicles gt_title=How AI use cases are evolving in the time of COVID-19
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=55, dates=6, evidence_hits=8, attribution_hits=14, domains=5.
+- Support level: 1.00
+  Justification: Evidence markers=8 for claim hits=39.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=0, disclosure_hits=0, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 8.00 (range 0.00 to 8.00)
+Row sum: 8.00 / 8.00
+- Attribution: 2.00
+  Justification: Attribution markers=14, quote_pairs=15, distinct_entities=71.
+- Single-source thought leadership: 2.00
+  Justification: domain_count=5, attribution_hits=14, hype_hits=0.
+- Analyst dependence: 2.00
+  Justification: major_bank_hits=0, academic_hits=4, pr_source_hits=0, attribution_hits=14.
+- Corroboration: 2.00
+  Justification: domain_count=5, evidence_hits=8, attribution_hits=14.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=39, number_count=55, evidence_hits=8.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=39, measurable_signal(numbers+dates+timeline)=63.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 11.00
+TOTAL: 11.00 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 17: How AI use cases are evolving in the time of COVID-19
+- MAE vs GT (LLM): 0.67 | Accuracy vs GT (LLM): 0.61
+- MAE vs GT (NLP): 1.00 | Accuracy vs GT (NLP): 0.50
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=0.25/0.88, C) Topic-level penalties=1.00/0.50
+- Section MAE/Acc NLP: A) Article-level=0.00/1.00, B) Support/Sourcing=1.75/0.12, C) Topic-level penalties=1.00/0.50
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=0.00, LLM=0.00 (acc=1.00), NLP=2.00 (acc=0.00)
+- col 12 [Single-source thought leadership]: GT=0.00, LLM=0.00 (acc=1.00), NLP=2.00 (acc=0.00)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 14 [Corroboration]: GT=0.00, LLM=0.00 (acc=1.00), NLP=2.00 (acc=0.00)
+- col 15 [Precision without method penalty]: GT=-1.00, LLM=0.00 (acc=0.50), NLP=0.00 (acc=0.50)
+- col 16 [Claim revisitability penalty]: GT=-1.00, LLM=0.00 (acc=0.50), NLP=0.00 (acc=0.50)
+
+------------------------------------------------------------------------------------------
+PDF: article pdfs/Self Driving Cars/Will Humans Still Drive in an Autonomous Future?.pdf
+Extracted characters: 14571
+Title match: matched=True score=1.0 candidate=Will Humans Still Drive in an Autonomous Future? gt_title=Will Humans Still Drive in an Autonomous Future?
+==========================================================================================
+NLP PROXY RUBRIC REPORT
+==========================================================================================
+A) Article-level
+Score: 3.00 (range -1.00 to 3.00)
+Row sum: 3.00 / 3.00
+- Anchor & transparency: 2.00
+  Justification: Anchors: channels=5/5, numbers=106, dates=10, evidence_hits=5, attribution_hits=3, domains=7.
+- Support level: 1.00
+  Justification: Evidence markers=5 for claim hits=62.
+- Right-of-reply + advertisement penalty: 0.00
+  Justification: ad_hits=7, disclosure_hits=4, reply_hits=0.
+Summary: A-level scores capture anchor quality, support evidence, and ad/right-of-reply penalty.
+
+B) Support/Sourcing
+Score: 5.59 (range 0.00 to 8.00)
+Row sum: 5.59 / 8.00
+- Attribution: 0.59
+  Justification: Attribution markers=3, quote_pairs=5, distinct_entities=183.
+- Single-source thought leadership: 2.00
+  Justification: domain_count=7, attribution_hits=3, hype_hits=1.
+- Analyst dependence: 1.00
+  Justification: major_bank_hits=0, academic_hits=0, pr_source_hits=0, attribution_hits=3.
+- Corroboration: 2.00
+  Justification: domain_count=7, evidence_hits=5, attribution_hits=3.
+Summary: B-level scores evaluate attribution depth, source diversity, analyst/source quality, and corroboration.
+
+C) Topic-level penalties
+Score: 0.00 (range -4.00 to 0.00)
+Row sum: 0.00 / 0.00
+- Precision without method penalty: 0.00
+  Justification: claim_hits=62, number_count=106, evidence_hits=5.
+- Claim revisitability penalty: 0.00
+  Justification: claim_hits=62, measurable_signal(numbers+dates+timeline)=124.
+Summary: C-level penalties apply when methods are vague and claims are not realistically revisit-able.
+
+A+B after interview modifier x1.00: 8.59
+TOTAL: 8.59 (range -5.00 to 11.00)
+Overall summary: Final rubric NLP scoring completed from extracted PDF text.
+
+GT rubric comparison (column-by-column):
+- GT row 11: Will Humans Still Drive in an Autonomous Future?
+- MAE vs GT (LLM): 1.11 | Accuracy vs GT (LLM): 0.39
+- MAE vs GT (NLP): 0.60 | Accuracy vs GT (NLP): 0.70
+- Section MAE/Acc LLM: A) Article-level=1.00/0.33, B) Support/Sourcing=1.00/0.50, C) Topic-level penalties=1.50/0.25
+- Section MAE/Acc NLP: A) Article-level=0.00/1.00, B) Support/Sourcing=0.60/0.70, C) Topic-level penalties=1.50/0.25
+- col 8 [Anchor & transparency]: GT=2.00, LLM=0.00 (acc=0.00), NLP=2.00 (acc=1.00)
+- col 9 [Support level]: GT=1.00, LLM=0.00 (acc=0.00), NLP=1.00 (acc=1.00)
+- col 10 [Right-of-reply + advertisement penalty]: GT=0.00, LLM=0.00 (acc=1.00), NLP=0.00 (acc=1.00)
+- col 11 [Attribution]: GT=1.00, LLM=0.00 (acc=0.50), NLP=0.59 (acc=0.80)
+- col 12 [Single-source thought leadership]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 13 [Analyst dependence]: GT=1.00, LLM=0.00 (acc=0.50), NLP=1.00 (acc=1.00)
+- col 14 [Corroboration]: GT=1.00, LLM=0.00 (acc=0.50), NLP=2.00 (acc=0.50)
+- col 15 [Precision without method penalty]: GT=-1.00, LLM=0.00 (acc=0.50), NLP=0.00 (acc=0.50)
+- col 16 [Claim revisitability penalty]: GT=-2.00, LLM=0.00 (acc=0.00), NLP=0.00 (acc=0.00)
+
